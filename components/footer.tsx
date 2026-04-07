@@ -173,7 +173,7 @@ export function Footer() {
 
           {/* Copyright */}
           <p className="text-[10px] text-gray-500 font-light text-center md:text-right">
-            © {currentYear} Lumière Parfum. Todos os direitos reservados.
+            © {currentYear} Mary costa presentes. Todos os direitos reservados.
           </p>
         </div>
       </div>
